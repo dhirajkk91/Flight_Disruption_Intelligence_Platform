@@ -182,3 +182,53 @@
     NFR-USE-03
     The application should work effectively on common desktop and mobile screen sizes.
 
+## 4. V1 Scope
+
+### V1 — Historical Disruption Intelligence
+
+The first version of the platform will focus on building a complete and reproducible historical flight-disruption data and analytics pipeline. V1 will establish the data foundation required for later near-real-time and production capabilities.
+
+### 4.1 Data Pipeline
+
+    V1 will:
+
+    - acquire an authoritative historical U.S. flight dataset,
+    - preserve the original source data,
+    - validate incoming records,
+    - clean and transform the data into a consistent analytical representation,
+    - handle missing, invalid, and duplicate records appropriately,
+    - create reproducible data-processing workflows,
+    - and store processed information in a form suitable for analysis and machine learning.
+
+### 4.2 Historical Analytics
+
+    V1 will provide analysis of flight disruption patterns including, where supported by the data:
+
+    - overall delay and cancellation rates,
+    - delay severity,
+    - trends over time,
+    - airport-level disruption patterns,
+    - airline-level disruption patterns,
+    - route-level disruption patterns,
+    - time-of-day patterns,
+    - day-of-week patterns,
+    - seasonal patterns,
+    - and other relationships discovered during exploratory analysis.
+
+### 4.3 Analytical Dashboard
+
+    V1 will provide an interactive dashboard that allows users to explore historical disruption data. The dashboard will have appropriate filters and comparisons and will communicate important metrics and trends clearly.
+
+### 4.4 Machine Learning Baseline
+
+    V1 will investigate whether information available before a flight's outcome can be used to estimate disruption risk. it includes:
+
+    - a clearly defined prediction target,
+    - identification of information that would realistically be available at prediction time,
+    - a simple baseline,
+    - appropriate time-aware dataset splitting,
+    - prevention of data leakage,
+    - feature engineering,
+    - evaluation using appropriate metrics,
+    - comparison of at least one meaningful model against the baseline,
+    - and error analysis.
