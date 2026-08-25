@@ -30,3 +30,6 @@ data/processed/*
 !data/raw/.gitkeep
 !data/interim/.gitkeep
 !data/processed/.gitkeep
+
+# doc for ownself for this project
+personal_notes.md
